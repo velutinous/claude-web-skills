@@ -4,7 +4,7 @@
 #   ./install.sh --project  install into this repo  (./.claude/skills)
 set -eu
 
-REPO="https://github.com/bossalone/claude-web-skills"
+REPO="https://github.com/velutinous/claude-web-skills"
 DEST="$HOME/.claude/skills"
 [ "${1:-}" = "--project" ] && DEST="$(pwd)/.claude/skills"
 

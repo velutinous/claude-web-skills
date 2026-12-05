@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bossalone/claude-web-skills/actions/workflows/test.yml"><img src="https://github.com/bossalone/claude-web-skills/actions/workflows/test.yml/badge.svg" alt="Tests" /></a>
+  <a href="https://github.com/velutinous/claude-web-skills/actions/workflows/test.yml"><img src="https://github.com/velutinous/claude-web-skills/actions/workflows/test.yml/badge.svg" alt="Tests" /></a>
   <img src="https://img.shields.io/badge/skills-5-2CB67D" alt="5 skills" />
   <img src="https://img.shields.io/badge/license-MIT-7F5AF0" alt="MIT license" />
-  <a href="https://github.com/bossalone/claude-web-skills/stargazers"><img src="https://img.shields.io/github/stars/bossalone/claude-web-skills?color=7F5AF0" alt="Stars" /></a>
+  <a href="https://github.com/velutinous/claude-web-skills/stargazers"><img src="https://img.shields.io/github/stars/velutinous/claude-web-skills?color=7F5AF0" alt="Stars" /></a>
 </p>
 
 ---
@@ -33,13 +33,13 @@ Every skill reads your actual files, reports only what it verified, cites the fi
 For your user account, so the skills work in every project:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bossalone/claude-web-skills/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/velutinous/claude-web-skills/main/install.sh | sh
 ```
 
 For a single project, so your whole team gets them through the repo:
 
 ```bash
-git clone https://github.com/bossalone/claude-web-skills
+git clone https://github.com/velutinous/claude-web-skills
 cd your-project
 ../claude-web-skills/install.sh --project
 ```
